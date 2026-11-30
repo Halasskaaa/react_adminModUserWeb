@@ -25,7 +25,6 @@ export function UserSzornyLista({ szorny }: SzornyProps) {
                             <td>{szornyek.szint}</td>
                             <td>{szornyek.maxHp}</td>
                             <td>{szornyek.baratsagosE ? "Barátságos" : "Nem barátságos"}</td>
-                            <td>{szornyek.veszSzint}</td>
                             <td>{szornyek.krealasiIdo.toString()}</td>
                         </tr>
                     ))}

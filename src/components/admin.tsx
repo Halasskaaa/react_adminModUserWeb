@@ -7,7 +7,6 @@ const [nev,setNev] = useState<string>("")
 const [szint,setSzint] = useState<number>(0)
 const [maxHp,setMaxHp] = useState<number>(0)
 const [baratsagosE,setBaratsagosE] = useState<string>("")
-const [veszSzint,setVeszSzint] = useState<number>(0)
 const [krealasiIdo,setKrealasiIdo] = useState<string>("")
 
 async function szornyFelvetel(e: Event) {
@@ -17,7 +16,6 @@ async function szornyFelvetel(e: Event) {
         szint:szint,
         maxHp:maxHp,
         baratsagosE:baratsagosE,
-        veszSzint:veszSzint,
         krealasiIdo:krealasiIdo
     }
     try {
@@ -35,7 +33,6 @@ async function szornyFelvetel(e: Event) {
         setSzint(0);
         setMaxHp(0);
         setBaratsagosE("");
-        setVeszSzint(0);
         setKrealasiIdo("");
     } catch (error) {
         console.error("Hiba történt felvételnél: ", error)
@@ -48,5 +45,10 @@ interface SzornyProps {
 
 
 export function AdminSzornyLista({szorny}:SzornyProps) {
+    <h2>Szörny felvétele</h2>
 
 }
+
+//https://github.com/Halasskaaa/jsonwebcrudReact/blob/main/src/App.tsx
+//https://github.com/Halasskaaa/reactCrud/blob/main/src/components/AdminLaptop.tsx
+//https://github.com/Halasskaaa/reactCrud/blob/main/src/App.tsx
