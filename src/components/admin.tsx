@@ -48,6 +48,9 @@ export function AdminSzornyLista({ szorny }: SzornyProps) {
     <>
       <h2>Szörny felvétele</h2>
       <form className="form form-control" onSubmit={() => {szornyFelvetel}}>
+        <label htmlFor="input_nev" aria-placeholder="Név"></label>
+        <input type="text" />
+
 
       </form>
     </>
