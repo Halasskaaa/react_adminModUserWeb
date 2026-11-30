@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
-import 'bootstrap/dist/css/bootstrap.min.css';
+import "bootstrap/dist/css/bootstrap.min.css";
 import type { Szorny } from "./types/monsterType";
 import { UserSzornyLista } from "./components/user";
+import Fejlec from "./components/fejlec";
 
 function App() {
   const [menu, setMenu] = useState("index");
@@ -12,19 +13,40 @@ function App() {
       try {
         const response = await fetch("http://localhost:3000/szornyek");
         const data: Szorny[] = await response.json();
-        setSzorny(data)
+        setSzorny(data);
       } catch (error) {
         console.log("Hiba történt: " + error.message);
       }
     }
     fetchSzornyek();
-  }, [])
+  }, []);
 
   return (
     <>
-      <UserSzornyLista szorny={szornyek}></UserSzornyLista>
+    <Fejlec setMenu={setMenu}/>
+
+      <main>
+        {menu === "index" && (
+          <div className="row">
+            <UserSzornyLista szorny={szornyek}></UserSzornyLista>
+          </div>
+        )}
+
+        {menu === "moderator" && (
+          <div className="row">
+
+          </div>
+        )}
+
+
+        {menu === "admin" && (
+          <div className="row">
+
+          </div>
+        )}
+      </main>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
