@@ -3,6 +3,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import type { Szorny } from "./types/monsterType";
 import { UserSzornyLista } from "./components/user";
 import Fejlec from "./components/fejlec";
+import Lablec from "./lablec";
 
 function App() {
   const [menu, setMenu] = useState("index");
@@ -45,6 +46,8 @@ function App() {
           </div>
         )}
       </main>
+
+      <Lablec/>
     </>
   );
 }
