@@ -14,13 +14,12 @@ export function UserSzornyLista({ szorny }: SzornyProps) {
                         <th>Szint (1-10)</th>
                         <th>Max. HP (15-100)</th>
                         <th>Barátságos-e</th>
-                        <th>Veszélyességi szintje</th>
                         <th>Kreálás ideje</th>
                     </tr>
                 </thead>
                 <tbody>
                     {szorny.map((szornyek) => (
-                        <tr>
+                        <tr key={szornyek.id}>
                             <td>{szornyek.nev}</td>
                             <td>{szornyek.szint}</td>
                             <td>{szornyek.maxHp}</td>

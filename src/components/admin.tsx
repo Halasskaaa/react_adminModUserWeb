@@ -53,6 +53,8 @@ export function AdminSzornyLista({ szorny }: SzornyProps) {
 
 
       </form>
+
+      
     </>
   );
 }

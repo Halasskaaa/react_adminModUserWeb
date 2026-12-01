@@ -3,7 +3,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import type { Szorny } from "./types/monsterType";
 import { UserSzornyLista } from "./components/user";
 import Fejlec from "./components/fejlec";
-import Lablec from "./lablec";
+import Lablec from "./components/lablec";
 
 function App() {
   const [menu, setMenu] = useState("index");
@@ -16,7 +16,7 @@ function App() {
         const data: Szorny[] = await response.json();
         setSzorny(data);
       } catch (error) {
-        console.log("Hiba történt: " + error.message);
+        console.error("Hiba történt: " + error);
       }
     }
     fetchSzornyek();
@@ -29,13 +29,13 @@ function App() {
       <main>
         {menu === "index" && (
           <div className="row">
-            <UserSzornyLista szorny={szornyek}></UserSzornyLista>
+            <UserSzornyLista szorny={szornyek}/>
           </div>
         )}
 
         {menu === "moderator" && (
           <div className="row">
-
+            
           </div>
         )}
 
