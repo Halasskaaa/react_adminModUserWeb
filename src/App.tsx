@@ -4,6 +4,7 @@ import type { Szorny } from "./types/monsterType";
 import { UserSzornyLista } from "./components/user";
 import Fejlec from "./components/fejlec";
 import Lablec from "./components/lablec";
+import { AdminSzorny } from "./components/admin";
 
 function App() {
   const [menu, setMenu] = useState("index");
@@ -42,7 +43,7 @@ function App() {
 
         {menu === "admin" && (
           <div className="row">
-
+            <AdminSzorny szorny={szornyek} setSzornyek={setSzorny}/>
           </div>
         )}
       </main>

@@ -19,7 +19,7 @@ export function UserSzornyLista({ szorny }: SzornyProps) {
                 </thead>
                 <tbody>
                     {szorny.map((szornyek) => (
-                        <tr key={szornyek.id}>
+                        <tr>
                             <td>{szornyek.nev}</td>
                             <td>{szornyek.szint}</td>
                             <td>{szornyek.maxHp}</td>
